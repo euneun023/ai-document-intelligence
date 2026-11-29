@@ -1,0 +1,16 @@
+{"ref": "OPS-1:1", "text": "Every deployment must record the image digest and the operator who approved it."}
+{"ref": "OPS-1:2", "text": "A rollback restores the previous image digest recorded in the deployment log."}
+{"ref": "OPS-1:3", "text": "Health checks must pass for five minutes before traffic is shifted to a new revision."}
+{"ref": "OPS-2:1", "text": "Backups are encrypted at rest and restored monthly in an isolated environment."}
+{"ref": "OPS-2:2", "text": "A restore drill measures recovery time and recovery point against the stated objectives."}
+{"ref": "OPS-2:3", "text": "Backup credentials are rotated after any operator leaves the team."}
+{"ref": "SEC-1:1", "text": "Service accounts receive only the permissions required for a single workload."}
+{"ref": "SEC-1:2", "text": "Long-lived access keys are replaced by short-lived federated credentials."}
+{"ref": "SEC-1:3", "text": "Every privileged change is reviewed by a second operator before it is applied."}
+{"ref": "SEC-2:1", "text": "Audit logs are append-only and retained for one year."}
+{"ref": "SEC-2:2", "text": "An approval recorded without a reviewer identity is treated as invalid."}
+{"ref": "REL-1:1", "text": "A retry is allowed only when the previous attempt is known to have failed without side effects."}
+{"ref": "REL-1:2", "text": "When the outcome of an attempt is uncertain, the job is held for human recovery instead of retried."}
+{"ref": "REL-1:3", "text": "Budget limits stop a job before additional paid calls are made."}
+{"ref": "REL-2:1", "text": "Checkpoints store a content hash so that resumed work can detect modified results."}
+{"ref": "REL-2:2", "text": "Rollback and restore procedures are rehearsed before they are needed in production."}
